@@ -1,0 +1,38 @@
+package demo;
+import java.util.Scanner;
+
+public class MergeArrays {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // First array
+        int n1 = sc.nextInt();
+        int[] a = new int[n1];
+        for (int i = 0; i < n1; i++) {
+            a[i] = sc.nextInt();
+        }
+
+        // Second array
+        int n2 = sc.nextInt();
+        int[] b = new int[n2];
+        for (int i = 0; i < n2; i++) {
+            b[i] = sc.nextInt();
+        }
+
+        // Merged array
+        int[] c = new int[n1 + n2];
+
+        for (int i = 0; i < n1; i++) {
+            c[i] = a[i];
+        }
+
+        for (int i = 0; i < n2; i++) {
+            c[n1 + i] = b[i];
+        }
+
+        // Print merged array
+        for (int i = 0; i < c.length; i++) {
+            System.out.print(c[i] + " ");
+        }
+    }
+}
